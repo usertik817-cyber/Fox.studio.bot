@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101321"><meta name="description" content="ساخت و مدیریت ربات روبیکا بدون برنامه‌نویسی با FAX BOT STUDIO">
+  <title>FAX BOT STUDIO | مدیریت ربات روبیکا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">F</span><span><b>FAX BOT</b><small>STUDIO</small></span></a>
+      <div class="workspace-label">فضای کاری</div>
+      <nav class="nav">
+        <button class="nav-item active" data-view="home"><span>▦</span> نمای کلی</button>
+        <button class="nav-item" data-view="bots"><span>◈</span> ربات‌های من</button>
+        <button class="nav-item" data-view="commands"><span>⌘</span> دستورها و منو</button>
+        <button class="nav-item" data-view="store"><span>✦</span> فروشگاه قابلیت‌ها</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">?</span><b>شروع سریع</b><p>رباتت را وصل کن و اولین پاسخ خودکار را بساز.</p><a href="https://rubika.ir/botapi" target="_blank" rel="noreferrer">راهنمای API روبیکا ↗</a></div>
+        <button class="account-row" id="accountBtn"><span class="avatar">ف</span><span class="account-copy"><b id="userEmail">حساب کاربری</b><small>فضای شخصی</small></span><span class="dots">•••</span></button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="باز کردن منو">☰</button><div class="crumb">فضای کاری <span>/</span> <b id="pageTitle">نمای کلی</b></div><div class="top-actions"><span class="secure-pill"><i></i> اتصال امن</span><button class="icon-btn" id="topAddBot" title="افزودن ربات">＋</button></div></header>
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden><section class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose">×</button><div id="modalBody"></div></section></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
